@@ -1,0 +1,63 @@
+{
+ "goal": "Investigate Nova's secure Cloudflare token handling, retrieval, decryption, formatting, and API verification status.",
+ "language": "English",
+ "complete": "A detailed investigation report covering Nova's Cloudflare token retrieval, decryption status, string type verification, formatting checks (double encryption, JSON serialization, quotes, whitespace, Bearer prefixes), exact header construction, and the result of testing GET https://api.cloudflare.com/client/v4/user/tokens/verify including HTTP status and sanitized response.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "How is the Cloudflare token retrieved from secure storage in Nova and is it decrypted?",
+   "queries": [
+    "Nova Cloudflare token secure storage retrieval decryption",
+    "Nova secure storage token get decrypt"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "Is the retrieved token a plain string and does it suffer from double encryption, JSON serialization, quotes, or whitespace?",
+   "queries": [
+    "Nova Cloudflare token plain string double encryption json serialization",
+    "Nova token whitespace quotes bearer prefix"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 3,
+   "q": "How is the Authorization header constructed for Cloudflare API requests in Nova?",
+   "queries": [
+    "Nova Cloudflare API Authorization header Bearer",
+    "Nova client v4 user tokens verify header"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 4,
+   "q": "What is the result of testing GET https://api.cloudflare.com/client/v4/user/tokens/verify with Nova's implementation?",
+   "queries": [
+    "Nova cloudflare api client v4 user tokens verify test",
+    "Cloudflare token verify api response status"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

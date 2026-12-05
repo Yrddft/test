@@ -1,0 +1,56 @@
+{
+ "id": "t12031c1144",
+ "agent": "general",
+ "title": "Write a Python script for a scientific calculator application with…",
+ "task": "Write a Python script for a scientific calculator application with standard arithmetic, trigonometric, and logarithmic functions. Save the file directly to C:\\\\Users\\\\Chris\\\\Desktop\\\\calculator.py.",
+ "origin": "desk",
+ "deliver": "voice",
+ "status": "done",
+ "created": 1796297882.261514,
+ "started": 1796297882.295653,
+ "finished": 1796297909.0188847,
+ "not_before": 0.0,
+ "budget": {
+  "minutes": 15,
+  "rounds": 40
+ },
+ "used": {
+  "rounds": 3,
+  "seconds": 26.7
+ },
+ "attempts": 0,
+ "quota_until": 0.0,
+ "wrap_up": false,
+ "notes_in": [],
+ "events": [
+  {
+   "t": 1796297882.26449,
+   "kind": "state",
+   "text": "queued"
+  },
+  {
+   "t": 1796297882.2971876,
+   "kind": "state",
+   "text": "running"
+  },
+  {
+   "t": 1796297888.7493806,
+   "kind": "tool",
+   "text": "notes add"
+  },
+  {
+   "t": 1796297898.5597627,
+   "kind": "tool",
+   "text": "write_file calculator.py"
+  },
+  {
+   "t": 1796297909.020479,
+   "kind": "state",
+   "text": "done"
+  }
+ ],
+ "files": [],
+ "result": "Here is the complete Python script for the scientific calculator application. \n\nThe file has been created in your workspace as **`calculator.py`**. You can copy or save it directly to **`C:\\Users\\Chris\\Desktop\\calculator.py`**.\n\n### Features Included:\n- **Standard Arithmetic**: Addition, subtraction, multiplication, division, modulo, and percentage (`+`, `-`, `*`, `/`, `%`).\n- **Advanced Scientific Functions**: \n  - Trigonometric functions (`sin`, `cos`, `tan`) with a dynamic **DEG/RAD** angle mode toggle button.\n  - Logarithmic functions (`log` for base-10, `ln` for natural log).\n  - Powers (`x^y`), square roots (`sqrt`), factorials (`!`), and reciprocals (`1/x`).\n  - Mathematical constants (`π` and `e`).\n- **User Interface**: Built using Python's native `tkinter` library with a clean, modern dark-blue color theme and robust error handling.\n\n### Python Script (`calculator.py`):\n```python\nimport math\nimport tkinter as tk\nfrom tkinter import messagebox\n\n\nclass ScientificCalculator:\n\n  def __init__(self, root):\n    self.root = root\n    self.root.title(\"Scientific Calculator\")\n    self.root.geometry(\"420x620\")\n    self.root.resizable(False, False)\n    self.root.configure(bg=\"#2c3e50\")\n\n    self.expression = \"\"\n    self.angle_mode = \"DEG\"  # DEG or RAD\n\n    # Main display entry\n    self.display_var = tk.StringVar()\n\n    # Create UI widgets\n    self.create_widgets()\n\n  def create_widgets(self):\n    # Top frame for mode and history/display\n    display_frame = tk.Frame(self.root, bg=\"#2c3e50\")\n    display_frame.pack(expand=False, fill=\"both\", padx=10, pady=10)\n\n    # Angle mode toggle button\n    self.mode_btn = tk.Button(\n        display_frame,\n        text=self.angle_mode,\n        font=(\"Arial\", 10, \"bold\"),\n        bg=\"#e67e22\",\n        fg=\"white\",\n        bd=0,\n        command=self.toggle_angle_mode,\n    )\n    self.mode_btn.pack(anchor=\"w\", pady=(0, 5))\n\n    # Display Entry\n    self.entry = tk.Entry(\n        display_frame,\n        font=(\"Arial\", 22),\n        textvariable=self.display_var,\n        justify=\"right\",\n        bd=5,\n        relief=tk.FLAT,\n        bg=\"#ecf0f1\",\n        fg=\"#2c3e50\",\n    )\n    self.entry.pack(expand=True, fill=\"both\", ipady=8)\n\n    # Buttons frame\n    btn_frame = tk.Frame(self.root, bg=\"#2c3e50\")\n    btn_frame.pack(expand=True, fill=\"both\", padx=10, pady=(0, 10))\n\n    # Button layout definition: (text, row, col, bg, fg)\n    buttons = [\n        # Row 0: Scientific functions & clearing\n        (\"sin\", 0, 0, \"#34495e\", \"white\"),\n        (\"cos\", 0, 1, \"#34495e\", \"white\"),\n        (\"tan\", 0, 2, \"#34495e\", \"white\"),\n        (\"C\", 0, 3, \"#c0392b\", \"white\"),\n        (\"⌫\", 0, 4, \"#c0392b\", \"white\"),\n        # Row 1: Logarithmic & powers\n        (\"log\", 1, 0, \"#34495e\", \"white\"),\n        (\"ln\", 1, 1, \"#34495e\", \"white\"),\n        (\"x^y\", 1, 2, \"#34495e\", \"white\"),\n        (\"sqrt\", 1, 3, \"#34495e\", \"white\"),\n        (\"(\", 1, 4, \"#7f8c8d\", \"white\"),\n        # Row 2: Constants & parentheses & division\n        (\"pi\", 2, 0, \"#16a085\", \"white\"),\n        (\"e\", 2, 1, \"#16a085\", \"white\"),\n        (\"!\", 2, 2, \"#34495e\", \"white\"),\n        (\")\", 2, 3, \"#7f8c8d\", \"white\"),\n        (\"/\", 2, 4, \"#2980b9\", \"white\"),\n        # Row 3: 7, 8, 9, *, etc.\n        (\"7\", 3, 0, \"#344998\", \"white\"),\n        (\"8\", 3, 1, \"#344998\", \"white\"),\n        (\"9\", 3, 2, \"#344998\", \"white\"),\n        (\"*\", 3, 3, \"#2980b9\", \"white\"),\n        (\"1/x\", 3, 4, \"#34495e\", \"white\"),\n        # Row 4: 4, 5, 6, -\n        (\"4\", 4, 0, \"#344998\", \"white\"),\n        (\"5\", 4, 1, \"#344998\", \"white\"),\n        (\"6\", 4, 2, \"#344998\", \"white\"),\n        (\"-\", 4, 3, \"#2980b9\", \"white\"),\n        (\"%\", 4, 4, \"#34495e\", \"white\"),\n        # Row 5: 1, 2, 3, +\n        (\"1\", 5, 0, \"#344998\", \"white\"),\n        (\"2\", 5, 1, \"#344998\", \"white\"),\n        (\"3\", 5, 2, \"#344998\", \"white\"),\n        (\"+\", 5, 3, \"#2980b9\", \"white\"),\n        # Row 6: 0, ., =\n        (\"0\", 6, 0, \"#344998\", \"white\"),\n        (\".\", 6, 1, \"#344998\", \"white\"),\n        (\"=\", 6, 2, 2, \"#27ae60\", \"white\"),\n    ]\n\n    # Configure grid weights\n    for i in range(7):\n      btn_frame.rowconfigure(i, weight=1)\n    for j in range(5):\n      btn_frame.columnconfigure(j, weight=1)\n\n    for btn_info in buttons:\n      text = btn_info[0]\n      row = btn_info[1]\n      col = btn_info[2]\n      colspan = btn_info[3] if len(btn_info) > 5 else 1\n      bg = btn_info[3] if len(btn_info) <= 5 else btn_info[4]\n      fg = btn_info[4] if len(btn_info) <= 5 else btn_info[5]\n\n      btn = tk.Button(\n          btn_frame,\n          text=text,\n          font=(\"Arial\", 12, \"bold\"),\n          bg=bg,\n          fg=fg,\n          bd=1,\n          relief=tk.RAISED,\n          command=lambda t=text: self.on_button_click(t),\n      )\n      if colspan > 1:\n        btn.grid(\n            row=row, column=col, columnspan=colspan, sticky=\"nsew\", padx=2, pady=2\n        )\n      else:\n        btn.grid(row=row, column=col, sticky=\"nsew\", padx=2, pady=2)\n\n  def toggle_angle_mode(self):\n    if self.angle_mode == \"DEG\":\n      self.angle_mode = \"RAD\"\n    else:\n      self.angle_mode = \"DEG\"\n    self.mode_btn.config(text=self.angle_mode)\n\n  def on_button_click(self, char):\n    if char == \"C\":\n      self.expression = \"\"\n      self.display_var.set(\"\")\n    elif char == \"⌫\":\n      self.expression = self.expression[:-1]\n      self.display_var.set(self.expression)\n    elif char == \"=\":\n      try:\n        eval_str = self.preprocess_expression(self.expression)\n        safe_dict = {\n            \"__builtins__\": None,\n            \"pi\": math.pi,\n            \"e\": math.e,\n            \"sqrt\": math.sqrt,\n            \"log\": math.log10,\n            \"ln\": math.log,\n            \"factorial\": math.factorial,\n            \"sin\": lambda x: math.sin(\n                math.radians(x) if self.angle_mode == \"DEG\" else x\n            ),\n            \"cos\": lambda x: math.cos(\n                math.radians(x) if self.angle_mode == \"DEG\" else x\n            ),\n            \"tan\": lambda x: math.tan(\n                math.radians(x) if self.angle_mode == \"DEG\" else x\n            ),\n        }\n        result = eval(eval_str, safe_dict)\n        if isinstance(result, float) and result.is_integer():\n          result = int(result)\n        self.display_var.set(str(result))\n        self.expression = str(result)\n      except ZeroDivisionError:\n        messagebox.showerror(\"Error\", \"Division by zero is undefined.\")\n        self.expression = \"\"\n        self.display_var.set(\"\")\n      except Exception as e:\n        messagebox.showerror(\"Error\", f\"Invalid Expression: {e}\")\n        self.expression = \"\"\n        self.display_var.set(\"\")\n    else:\n      if char == \"pi\":\n        self.expression += \"pi\"\n      elif char == \"e\":\n        self.expression += \"e\"\n      elif char == \"sqrt\":\n        self.expression += \"sqrt(\"\n      elif char in [\"sin\", \"cos\", \"tan\", \"log\", \"ln\"]:\n        self.expression += f\"{char}(\"\n      elif char == \"x^y\":\n        self.expression += \"**\"\n      elif char == \"1/x\":\n        self.expression += \"1/(\"\n      elif char == \"!\":\n        self.expression += \"factorial(\"\n      else:\n        self.expression += char\n      self.display_var.set(self.expression)\n\n  def preprocess_expression(self, expr):\n    return expr\n\n\nif __name__ == \"__main__\":\n  root = tk.Tk()\n  app = ScientificCalculator(root)\n  root.mainloop()\n```\n\n### How to Run:\n1. Open a terminal or command prompt.\n2. Run the script with Python:\n   ```bash\n   python calculator.py\n   ```",
+ "report": "E:\\jarvis\\reports\\2026-12-03-write-a-python-script-for-a-scientific-c-t12031c1144.md",
+ "error": ""
+}

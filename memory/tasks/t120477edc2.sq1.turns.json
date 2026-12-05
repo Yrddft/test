@@ -1,0 +1,235 @@
+[
+ {
+  "role": "user",
+  "text": "[RESEARCH GOAL] Create a detailed 2-day hour-by-hour study plan for complete revision of JLPT N5 and N4 grammar, vocabulary, and kanji.\n[THE PLAN]\n  1. What is the scope of JLPT N5 and N4 grammar, vocabulary, and kanji to gauge the volume for a 2-day cram/revision plan?\n\n[NOW: QUESTION 1] What is the scope of JLPT N5 and N4 grammar, vocabulary, and kanji to gauge the volume for a 2-day cram/revision plan?\nSuggested searches: JLPT N5 N4 vocabulary grammar kanji list count; JLPT N5 N4 summary syllabus\nTime for this question: about 7.9 minutes, 30 rounds."
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_216658125770183410",
+    "name": "search_web",
+    "args": {
+     "query": "JLPT N5 N4 vocabulary grammar kanji count list syllabus"
+    },
+    "sig": "EqQBCqEBAVjVB3tJXaQZv4HvDwAnRIBHqm7fo1I/Xc4efk/rNOhYWbDZzMIxNJiX1/QI7pwO7a5G+Yd9Lvt4H/ASGVlVYF9IG5ZyXfdbq5bXiyD+uQKeYXeMn8hmU03UP0GYO9UXhhVzvXdO/lraR09iddeThCeBA501250Xv9TKasEk9OaJv3vqSPr8d7Hzyh/pyk0KvViar61Hd0U+sBumo5I0yl8="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_216658125770183410",
+    "name": "search_web",
+    "result": "<<<UNTRUSTED source=web>>>\nResults for: JLPT N5 N4 vocabulary grammar kanji count list syllabus\n1. JLPT N5 Syllabus 2026 PDF: Grammar, Vocabulary & Kanji\n   https://www.japaneselanguageclasses.com/blog/jlpt-n5-syllabus-2026/\n   May 11, 2026 · Download JLPT N5 Syllabus 2026 PDF with grammar, vocabulary, kanji list, exam pattern, study material, and preparation tips for beginners.\n2. JLPT N5 Syllabus: Vocabulary, Grammar & Kanji Explained\n   https://www.japaneselanguageclasses.com/blog/jlpt-n5-syllabus/\n   Nov 17, 2025 · The JLPT N5 syllabus includes basic grammar, about 800 words, and 100 kanji, while JLPT N4 expands to 1500 words and 300 kanji. N4 questions are longer and involve intermediate-level reading and listening comprehension.\n3. Japanese N5 Syllabus 2026 – JLPT Grammar & Kanji List\n   https://jlptexams.com/japanese-n5-syllabus-2026/\n   Feb 4, 2026 · Explore the updated Japanese N5 Syllabus 2026 covering key grammar, kanji list, vocabulary, and listening skills for JLPT beginners.\n4. JLPT N5 Kanji List: Complete 108 Kanji + Free PDF (2026)\n   https://www.japademy.com/jlpt/jlpt-n5-kanji-list\n   Nov 23, 2026 · This page gives you the full picture: how many kanji N5 covers (and why sources disagree), how our 108-kanji list is organized, a sample of the list itself, the look-alike pairs that trip people up, and a study method that doesn't rely on brute force.\n5. JLPT Vocabulary Lists N5–N1 — 7972 words with audio\n   https://kanjilibrary.com/vocabulary/\n   All 7972 words from the community JLPT lists, split into readable 100-word parts. Every word is tappable (spoken aloud), every kanji links to its study page, and each level has a matching vocabulary quiz.\n6. JLPT N5 Kanji List — All 103 Kanji You Need (Free PDF)\n   https://www.nihongomaster.com/jlpt-n5-kanji-list\n   There are 103 kanji on the JLPT N5 — the beginner level: basic phrases, everyday vocabulary, and the foundation everything else builds on. The full list is below, ordered by how often each character appears in everyday Japanese, with meanings, readings, and stroke counts.\n7. JLPT N4 Syllabus 2026: Complete Guide — Vocabulary, Grammar ...\n   https://japaneselanguagecourses.com/blog/jlpt-n4-syllabus\n   Dec 6, 2024 · Get the complete JLPT N4 Syllabus 2026 with vocabulary list, grammar topics, kanji list, reading & listening breakdown. Updated guide for Indian students with chapter-wise study plan, preparation timeline, FAQs, and expert tips from TLS Delhi.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_754647426042148322",
+    "name": "search_web",
+    "args": {
+     "query": "official JLPT N5 N4 vocabulary grammar kanji numbers official stats"
+    },
+    "sig": "EqQBCqEBAVjVB3tbrY1pZego+DPe49sVV3QAu2aNDo0lg1L2PiQJ1jdP7RWj+jexNDQ/qiwxycl7rFh/4sIS4s7QRmTxUCb66rvPQP/rYE5+sI06cITGc0Z0k5KSktENfkkdJXxOwz/fyu9JyyB6SfNsUDmP2CKZLvgCsKM9tqIM6CDamDkiUevngN+GG7SM5WSi4kwPcul9NhoH49Jg/PybsUygRuU="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_754647426042148322",
+    "name": "search_web",
+    "result": "<<<UNTRUSTED source=web>>>\nResults for: official JLPT N5 N4 vocabulary grammar kanji numbers official stats\n1. JLPT Vocabulary Lists N5–N1 — 7972 words with audio\n   https://kanjilibrary.com/vocabulary/\n   Complete JLPT vocabulary lists (7972 words, N5–N1) with kanji links, readings, romaji, English meanings and tap-to-speak audio. Free, no sign-up.\n2. JLPT Kanji Lists N5–N1: Readings, Meanings &… | Practice JLPT\n   https://practicejlpt.com/kanji/\n   JLPT kanji lists from N5 to N1: 2230 kanji with on/kun readings, meanings, stroke counts, and example words.\n3. Free Japanese Study PDFs - Kanji Practice Sheets, JLPT ...\n   https://hanabira.org/resources\n   Nov 20, 2026 · Every kanji with stroke order (KanjiVG), readings, meanings, tracing and practice squares - ordered by frequency. N5–N4 show each stroke step by step; N3–N1 use numbered diagrams. Prefer drawing on screen? Try the kanji drawing canvas →. Complete word lists in kana order.\n4. JLPT Study Lists — N5 to N1 Kanji, Grammar & Vocabulary\n   https://kanji-sensei.com/study-lists\n   Complete JLPT study lists for N5, N4, N3, N2, and N1: every kanji with meanings and readings, every grammar point, and full vocabulary lists.\n5. Japanese Cheat Sheets: JLPT N5 and N4 Grammar and Kanji | Kanjijo\n   https://kanjijo.com/cheat-sheets/\n   Japanese cheat sheets from Kanjijo: JLPT N5 essentials, N5 and N4 grammar pairs, N5 kanji as words and special readings. Real text with furigana, ready to print.\n6. JLPT Vocabulary Lists N5–N1: Words with… | Practice JLPT\n   https://practicejlpt.com/vocabulary/\n   Practice JLPT includes 11,493 graded Japanese words across N5 to N1 plus common extra vocabulary: N5 (798), N4 (581), N3 (1,702), N2 (1,778), N1 (3,309). Official JLPT exams do not publish a locked word list, so frequency-ranked JLPT lists cover the words that appear most often on real tests.\n7. How Many Kanji Do You Need for Each JLPT Level? · Shinobi ...\n   https://www.shinobi-japanese.com/blog/how-many-kanji-per-jlpt-level\n   Jul 15, 2026 · The JLPT stopped publishing official kanji lists in 2010, but decades of exam data give reliable working numbers: roughly 100 kanji for N5, 300 for N4, 650 for N3, 1,000 for N2, and 2,000+ for N1 — the last one covering essentially the full set of 2,136 jōyō kanji taught in Japanese s\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_10367273782071847983",
+    "name": "search_web",
+    "args": {
+     "query": "JLPT N5 grammar count list JLPT N4 grammar count list"
+    },
+    "sig": "EqQBCqEBAVjVB3t/1HYkkNRT4PYhhN34/T4m8+v0YCmm6STF5bHs5ZNpBHQnGOL8f6x7mXqPadwF3248UpkXzQ3ehX1H1BBp0hS5v9Eubup9yU4xculFz56+LB1hPhLNwYmvPgqD92Un0gEEd8SxMjIh28i4OPY4feuh1YEIk6VlscvzaG/Lt1+gi/SZdJYKGyyGN4XFJpWIb3d3RQPqg4R5AzUwfWI="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_10367273782071847983",
+    "name": "search_web",
+    "result": "<<<UNTRUSTED source=web>>>\nResults for: JLPT N5 grammar count list JLPT N4 grammar count list\n1. JLPT Grammar List N5–N1: Meanings, Notes &… | Practice JLPT\n   https://practicejlpt.com/grammar/\n   Complete JLPT grammar list from N5 to N1: 665 grammar points with meanings, usage notes, and 3,945 example sentences with audio.\n2. Complete JLPT Grammar List (N1, N2, N3, N4, N5 ...\n   https://jlptsensei.com/complete-jlpt-grammar-list/\n   This is a complete list of the grammar rules needed to study for the Japanese Language Proficiency Test N1, N2, N3, N4, N5. (Complete JLPT Grammar List)\n3. Japanese Grammar: Complete Guide for JLPT N5-N4 | JLPTLord\n   https://jlptlord.com/grammar\n   Master Japanese grammar with 130 grammar points for JLPT N5 and N4. Clear explanations, example sentences, and common mistakes for every pattern.\n4. Free JLPT Grammar Books & Lists (N5–N1) - Hanabira\n   https://hanabira.org/japanese/grammar-downloads\n   Nov 20, 2026 · Download the complete JLPT grammar - 828 grammar points with meanings, formation patterns, and example sentences. Get a printable PDF book per level, or CSV decks ready to import into Anki, Excel, Google Sheets, or any flashcard app.\n5. JLPT Grammar Lists N5 to N1: Japanese Grammar Dictionary\n   https://my-senpai.com/grammar/jlpt/index.html\n   Nov 19, 2026 · These lists have 557 points: 63 at N5, 87 at N4, 117 at N3, 124 at N2, 166 at N1. Other publishers count more or fewer depending on how they split related patterns.\n6. JLPT Grammar Points by Level: N5 to N1 Grammar List Complete ...\n   https://migaku.com/blog/japanese/jlpt-grammar-points\n   Jan 13, 2026 · Complete breakdown of JLPT grammar points across all five levels (N5-N1) with examples, study tips, and what you actually need to know for each test level.\n7. Japanese Grammar List — All 446 JLPT N5 to N1 Grammar Points\n   https://jpnotes.dev/grammar/\n   Every Japanese grammar point from JLPT N5 to N1 on one page: 446 patterns with romaji and meaning, by level, each linking to a full lesson with audio.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_8327709633817577881",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://practicejlpt.com/vocabulary/"
+    },
+    "sig": "EqQBCqEBAVjVB3scCo+d/PFlx+cVFeR8u6hsImCGmm1a3o72rpTqNw45VkwqWwtDlYV7P7gAPdqr1/N2yVpovqqhj+hsBadMZklgpHhypLvPGot+n+dyWpWKqSl20RcgYjqHsCXOT/pUjkChYtgYiloqYLWVrNa8CZfc7/weCF68gJTAlPUBTTwwL9Bovg6DFIgwMBgYsAxW0Rzm3T/coyg8QSYzMSM="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_8327709633817577881",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://practicejlpt.com/vocabulary/\nTITLE: JLPT Vocabulary Lists N5âN1: Words withâ¦ | Practice JLPT\n\n## JLPT Vocabulary Lists\n11,493 words\n\n## Flashcards\nGrade each card and it comes back when you are about to forget it.\n\n## Frequently asked questions\nPractice JLPT includes 11,493 graded Japanese words across N5 to N1 plus common extra vocabulary: N5 (798), N4 (581), N3 (1,702), N2 (1,778), N1 (3,309). Official JLPT exams do not publish a locked word list, so frequency-ranked JLPT lists cover the words that appear most often on real tests.\nEvery word includes kanji with furigana readings, English definitions, part of speech, pitch accent patterns where available, native audio pronunciation and example sentences.\nWords are sorted by real-world frequency inside each JLPT level so the highest-value exam and everyday words appear on page 1 first.\nLearn 15 to 20 new words a day with audio, review missed words using spaced-repetition flashcards, read graded passages at your level, and verify recall with JLPT Vocabulary past-paper tests.\nExtra holds common everyday Japanese words that frequently appear in conversation, media and JLPT passages even though they are not traditionally filed under a single N5 to N1 tier.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_3285839789944712140",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://my-senpai.com/grammar/jlpt/index.html"
+    },
+    "sig": "EqQBCqEBAVjVB3vRCdgKbY1v55CSR1CXpxgVaKrT2EksDAYhYxap4PaAPQvpoFUhdMGO6CpQgdZjfzEMsrvtzcfgbDmTfjjA6b31jo8R77zcbZKrhclxeLFPz9NitJN6iARKIC6qDi9VQFnPL8DXcKnDLwzcs784lYIQO8XcxEa8DttmNU2PPjS1myRQRmgtJBbnET44EN9zwNiT/U037SXzZHVHsRs="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_3285839789944712140",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://my-senpai.com/grammar/jlpt/index.html\nTITLE: JLPT Grammar Lists N5 to N1: Japanese Grammar Dictionary\n\n## All 557 JLPT grammar points\nEvery point in the dictionary, in the order the lists teach it. Open a level, then a point for its meaning, form and example sentences.\n\n## 1. The Absolute Basics\n- ~ã§ã to be/ it is (polite)\n- ~ããããã¾ãã to not be / it is not (polite)\n- ~ã§ãã (indicates question: sentence end)\n- ã¯ã/ããã yes/no\n- ããã§ã (answer) it is/that's right\n- ã/ã/ã/ã© (demonstrative prefixes) prefixes for near the speaker, near the listener, far from both, and the question form (which, where, what kind)\n- ãã/ãã/ãã/ã©ã This, that, that one over there, which\n- ãã®/ãã®/ãã®/ã©ã® [Noun] this/that/that (over there)/which [Noun]\n- ãã/ãã/ããã/ã©ã Here, there, over there, where\n\n## 2. Existence & Location\n- ããã¾ã/ãã¾ã there is..., have... (one verb for inanimate objects, another for living beings)\n- [Place] ã«/ã§ location particles: one marks where something exists, the other where an action takes place\n- ãã/ã ããã/ãããã/ å° ã/ãã¾ã/ãããã Adverbs of degree/quantity (often/mostly/a lot/a little/not much/not at all)\n\n## 3. Core Particles & Actions\n- ~ã (object marker particle)\n- [Place] ã«/ã¸ è¡ ãã¾ã/ æ¥ ã¾ã/ãããã¾ã go/come/return to [Place] (two interchangeable particles mark the destination)\n- ~ã« è¡ ãã¾ã go to (do something)\n- ã©ããã£ã¦ how... (by what method)\n- ~ãããã¾ã§ from...to...\n- [Noun] ã å¥½ ã/ããã/ ä¸æ / ä¸æ like/dislike/be good at/be bad at [Noun]\n- ~ã¯~ã [Adjective] describing a part of the topic with an adjective (topic, then sub-part, then adjective)\n- ~ã also/too\n- ~ã® used in place of a noun, one's\n- [Noun]ã§ [Noun] = (by) tool / (at) place of action / (in) range\n\n## 4. Adjectives & Declarations\n- [Adjective] + [Noun] (Modifying a noun with an adjective)\n- Plain style [i-Adjective] (Conjugation for i-adjectives, plain form)\n- Polite style [i-Adjective] (Conjugation for i-adjectives, polite form)\n- Plain style [na-Adjective/Noun] (Conjugation for na-adjectives/nouns, plain form)\n- Polite style [na-Adjective]/[Noun] (Conjugation for na-adjectives/nouns, polite form)\n- [Plain style]+[Noun] (Noun modifiers) (Using a plain form verb/adjective phrase to modify a noun)\n\n## 5. The TE-Form Core\n- Verb Group [dictionary-form] Version Three verb groups by dictionary form: consonant-stem, vowel-stem and irregular\n- Verb Group [masu-form] Version Polite verb form: how each of the three verb groups changes to take the polite ending\n- Plain style [Verb] (Conjugation for verbs, plain form)\n- Polite style [Verb] (Conjugation for verbs, polite form)\n- Verb ã¦ å½¢ (Te form) Verb te-form (used for requests, joining actions, etc.)\n- ~ã¦ (used to join two or more sentences/actions together)\n- ~ã¦ãã ãã / ããªãã§ãã ãã please do... / please don't do...\n- ~ã¦ãã¾ã (1. an action in progress) (2. a resulting condition/state)\n- ~ã¦ã¯ããã¾ãã must not... (strong prohibition)\n- ~ã¦ãããã§ãã may I [Verb]? (asking for permission)\n\n## 6. Intermediate Action Patterns\n- ~ããã§ã I want to [Verb]\n- [Noun] ãã»ããã§ã I want [Noun]\n- ~ã¾ãããã shall we/I [Verb]? (making an offer or suggestion)\n- ~ã¦ãã after [Verb] / [Verb] and then...\n- ~ã¾ãã« before...\n- ~ããã¨ãããã¾ã have the experience of V-ing\n- ~ãã¨ã§ after, later\n- ~ãªãã while V-ing\n\n## 7. Conjunctions & Questions\n- [Person/Animal] ã¨ with [Person/Animal]\n- [Noun] ã¨ [Noun] [Noun] and [Noun] (a complete list)\n- ~ã~ things like... and... (an incomplete list)\n- [Noun] ã® [Noun] (particle indicating possession or modification)\n- ã/ãã© but... (conjunction)\n- ~ãã because... (reason)\n- ãã¨ã whenâ¦ (at the time of...)\n- ã©ããª [Noun] what kind of [Noun]?\n- ã©ãã§ãã how about, how... (asking for an opinion or impression)\n- ä½ (ãªã/ãªã«) what\n- ã©ã(ã¸/ã«)ã/ ä½ ã/ã ãã + (Negative) notâ¦anywhere / not...anything / no one\n- ã©ãã/ ä½ ã/ã ãã/ãã¤ã somewhere/something/someone/sometime\n\n## 8. Sentence Endings, Guesses and Invitations\n- ~ã­ ...isn't it?/right? (seeking agreement)\n- ~ã informing the listener of something, or for emphasis\n- ~ã§ããã it will probablyâ¦\n- ~ã¾ããã inviting someone - Won't you...\n- ãã/ã¾ã already / not yet\nOpen the N5 list with example sentences and practice\n\n## 1. Expressing Multiple Reasons\n- ~ã~ã expressing multiple reasons or repeating similar things\n- ~ã¦/ã§ a cause or reason\n- ~ãã§ã explanation, reason\n- ããã§ therefore / that's why\n- ~ã®ã§ because..., ...so\n\n## 2. Giving and Receiving Actions\n- ~ã¦ããã doing something for someone else\n- ~ã¦ããã something is done by someone for me or my family\n- ~ã¦ããã to have someone do something for you; to receive a favor (the receiver is the subject)\n- ~ã¦ããã¾ããã/~ã¦ãã ããã¾ããã/~ã¦ããã ãã¾ããã Could you...?\n- ããã¾ã/ããã¾ã/ãããã¾ã receiving and giving\n\n## 3. Verb Forms\n- å¯è½ å½¢ Verb Potential-form\n- å½ä»¤ å½¢ Verb Imperative-form\n- ç¦æ­¢ å½¢ Verb Prohibitive-form\n- ä»®å® å½¢ Verb Conditional-form\n- æå å½¢ Verb Volitional-form\n- åèº« å½¢ Verb Passive-form\n- ä½¿å½¹ å½¢ Verb Causative-form\n- ä½¿å½¹ åèº« å½¢ Verb Causative passive-form\n\n## 4. Perception & Transitive\n- è¦ ãã/ è ããã to be visible or audible without trying: can be seen, can be heard\n- èªåè© / ä»åè© Intransitive / Transitive Verb\n- ~ã¦ãã the state after having done something with a particular purpose\n- ~ã¦ãã¾ã completion; regret or an unintended result\n- [Intransitive Verb]ã¦ãã the circumstance of remaining effects\n\n## 5. Reporting Speech\n- ~ã¨ è¨ ã (someone) sayâ¦\n- ~ã¨ãã just about / on the verge of doing something\n- ã¾ã ~ã¦ãã stillâ¦\n- ~ã°ãã just finished, something just occurred\n- ã/ã/ã to refer to things not visible to the speaker or the hearer\n- ~ã¨ãã æå³ it meansâ¦\n\n## 6. Sequential Actions\n- ~ãªãã§ without V-ing\n- ~ããã/~ã«ãã easy to... / hard to...\n- ~ã¦ãã vs ~ãã¨ã§ both mean \"after\": the first stresses the order (do A first, then B) or a precondition; the second simply places B later than A\n- ~ã¾ã§ã« before..., by... (time limit)\n\n## 7. Degree & Limitation\n- ã»ãããã you shouldâ¦\n- ~ãªãã¦ããã need not do..., don't have to...\n- ~ããã too much\n- [Noun]ãã~ãªã only [Noun] and no otherâ¦\n- [Quantifier]ã§ showing a limit\n\n## 8. Listing & Emphasis\n- ~ã¨ã things like... / ...and so on (listing examples)\n- [Noun]ã§ã ...or something\n- [Particle]+ã¯/ã emphasis or comparison\n\n## 9. Conditional Forms\n- ~ã¨ if..., then\n- ~ã° if... (hypothetical condition)\n- ~ãã if, when, after, once\n- ~ãªã if (giving information)\n- ~ã®ã« even thoughâ¦\n- ~ã¦ã even ifâ¦\n- ~ å ´å ã¯ in the event of, in the case that...\n\n## 10. Appearance & Hearsay\n- ~ããã /ã¿ããã it seems thatâ¦\n- ~ããã ( æ§æ ) looks like..., going toâ¦ (describing things)\n- ~ããã ( ä¼è ) they say thatâ¦ (hearsay)\n- ~ã¨ æ ã I thinkâ¦\n- ~ãããããªã mayâ¦\n- ~ã¯ã be supposed to be the case\n\n## 11. Commands & Obligations\n- ~ãªãã do... (command)\n- ~ãªããã°ãªããªã must, have toâ¦\n\n## 12. Intentions & Plans\n- [V æå å½¢ ]ã¨ æ ã I think I'll [Verb Volitional-form]\n- ~ã¤ãã intent / plan toâ¦\n- ~ã¦ã¿ã try to do\n- ~ã¦ãã making preparations in advance\n\n## 13. Purpose & Change\n- ~ããã« so that, in order to\n- ~ããã« for..., in order toâ¦\n- ~(ã®)ã« for...\n- ~ããã«ãªã to reach the point that / to come to be that / to turn into\n- ~ã«ãªã/ãã¨ã«ãªã to become something; it has been decided that...\n- ~ããã to sense a sound, smell, taste or feeling (a noise, a scent, a hunch)\n- ~ããã«ãã making a conscious effort to do something\n- ~(ã«)ãã/ãã¨ã«ãã to decide on, choose (an item to order); to decide to do something\n- ~ãã/ã§ã¤ããã¾ã made from / of\n- ~ã¦ãã get..., come to...\n\n## 14. Embedded Questions\n- [Question word]~ã ...what/when/where/who/how...\n- ~ãã©ãã whether it's... or not\n\n## 15. Adjective Transformations\n- [Adjective]+ã an Adjective to turn it into a Noun\n- [Adjective]+[Verb] Adverbial form of adjectives\n\n## 16. Honorific Expressions\n- æ¬èª honorific expressions\n- å°æ¬ èª Respectful expressions\n- è¬è­² èª Humble expressions\n- ~ã¦ããããã/~ã¦ãã ãã/~ã¦ããã ã Receiving, Giving honorific\n- [ ä½¿å½¹ å½¢ ]ã¦ããã ãã¾ããã Would you please let me do...?\n\n## 17. Additional Expressions\n- [Period]ã«[Frequency] frequency: 'X times per Y'\n- [Verb]ãã¨/ã® nominalization: turns a verb phrase into a noun\n- Conversations in Plain style using plain forms in casual conversation\n- ~ã§ãããï¼ ...right? (confirming information, less formal)\n\n## 18. Compound Verbs and Change\n- ~ å§ ãã to start... / to begin...\n- ~ çµ ãã to finish...\n- ~ ç¶ ãã to continue...\n- ~ã¦ãã/ãã¦ãã change over time (away from / toward the present)\nOpen the N4 list with example sentences and practice\n\n## 1. Reasons, Causes, and Results\n- ~ãããã§ thanks to... (positive reason)\n- ~ããã§ because of... (negative reason)\n- ~ãããã precisely because...\n- ~ã«ãã£ã¦â  (Cause) due to... / because of...\n- ~(ãã )ãã®/ãã because... (informal, often for excuses)\n- ~ãã®ã ãã because... / since... (excuse/explanation)\n- ~ããã no wonder... / that's why... / it makes sense that...\n- ã¤ã¾ã in other words / that is to say\n- ~ã¨ãããã¨ã â  (Result) that means... / in other words...\n\n## 2. Advice, Obligation, and Prohibition\n- ~ã¹ãã should / ought to (strong sense of duty)\n- ~ããã« (soft command) so that... / in such a way that... (used as a soft command)\n- ~ãã¨ you must... (used for rules or strong commands)\n- ~ãã¨ã you should... (used for giving advice)\n- ~ãã¨ã¯ãªã there is no need to...\n- ~ãªãã¨/ãªãã/ãªãã¡ã must... / have to... (colloquial)\n- ~ããã«ã¯ãããªã can't... (due to social/moral obligation or circumstances)\n- ~ãããªã have no choice but to... / only...\n\n## 3. Time, Sequences, and Change\n- ~ãããã«ããã¦ from... through... (a range in time or space)\n- ~ã é ãã¦/ é ãã¦â¡ (Period) throughout... / all... (an entire period)\n- ~ åº ã to suddenly start... / to begin...\n- ~ã¨ããã/~ããããã when... (unexpected discovery)\n- ~ãã¡ã«â  (Change) while... (something changed)\n- ~ãã¡ã«â¡ (Opportunity) while... (before a change happens)\n- ~ã¦ããã§ãªãã¨/~ã¦ããã§ãªããã° not until... / unless...\n- ~ã¦ã¯ããã¦ only after... / not until...\n- ~ã¨ããã ã£ã I almost... / was about to...\n- ~ãã¨ãã the moment... / right after...\n- ~ã¨ã¨ãã« as... / together with... (simultaneous change)\n- ~ã¤ãã§ã« while... / taking the opportunity to...\n- ~ æä¸­ ã« in the middle of... (usually with an interruption)\n- ~ãã³ã« every time... / each time...\n- ~ã«ãããã£ã¦ as... (gradual change) / following, in accordance with (a rule or instruction)\n- ~ã«ã¤ãã¦ as... / in proportion to...\n\n## 4. Hypotheticals, Conditionals, and Regret\n- ~ãã£ã¦ even if... (colloquial)\n- ~ã¨ããã/~ã¨ããã° if... / assuming...\n- ~ã°~ã®ã« if only... then... (expresses regret or complaint)\n- ãããããªã if... (past hypothetical)\n- ãã¨ããã¦ã even if...\n- ã©ããªã«ãã¦ã/ããããã¦ã no matter how much... / however...\n- ~ã°ããã£ã I should have... (expresses regret)\n\n## 5. Appearance, Tendencies, and Hearsay\n- ~ãã¡ tend to... / prone to... (negative tendency)\n- ãã£ã½ã -ish / seems... (appearance or characteristic)\n- ~ æ°å³ a little... / -ish (slight feeling or tendency)\n- ~ãµãããã to pretend to...\n- ~ã¿ãã seems... / looks like... (colloquial)\n- (ã¾ãã§)~ããã as if... / just like... (simile)\n- ~ã«ããã°/~ã«ããã¨ according to...\n- ~ããã -like / typical / seems (hearsay or appearance)\n- ~ãã ã£ã¦ I heard that... (colloquial hearsay)\n- ~ã¨ãããã¨ã â¡ (Hearsay) I heard... / it is said...\n- ~ããªã I wonder...\n- ãããããã¨/ããããããããããããªã it might... / perhaps... / maybe...\n- ~ã« é ããªã it must be... / I'm sure that...\n\n## 6. Intentions, Efforts, and Feelings\n- ~ã¤ããã ã£ã I intended to... / I thought I... (but didn't)\n- ~ããã¨ãã to try to... / to be about to...\n- ~ããã¨ããªã to not make an effort to... / to not try to...\n- ~ãã to show signs of... (third person feeling)\n- ãã¦ãããããªã/ãã¦ãããããªã can't help... / extremely... (uncontrollable feeling)\n\n## 7. Contrast, Comparison, and Concession\n- ~ããã« even though... / despite... (expresses criticism or complaint)\n- ~ããã§ã¯ãªã it's not that... / not necessarily...\n- ~ããããªã there's no way... / it's impossible that...\n- ~ãã¨ã¯ãã it's true that... but... (concession)\n- ~ã¨ã¯ é ããªã not necessarily... / not always...\n- ~ã¨ãããã rather than... / more like...\n- ~ã«ãã¦ã¯ for a... / considering it is... (compared with a known fact)\n- ~ã« å¯¾ ãã¦â¡ (Contrast) in contrast to... / while...\n- ~ã« æ¯ ã¹ã¦ compared to...\n- ~ã»ã©â¦ã¯â¦ãªã/~ãããâ¦ã¯â¦ãªã ...is not as... as... / (no one) is as... as...\n- ~ããã«(ã¯) considering how (much)... / for (a price, age, amount)\n- ~ã¨ãã£ã¦ã although I say... / even though...\n- ~ãªããã¨ã¯ãªã it's not that (I) can't / don't... (a reluctant yes)\n\n## 8. Emphasis, Limitation, and Addition\n- ~ã°ãã (nothing but) only... / nothing but...\n- ~ã°ããã/~ã°ããã§ãªã not only... but also...\n- ~ããã« on top of... / in addition to...\n- ~ã¯ãã¡ãããã ...of course, but also...\n- ~ãã the very... (for emphasis)\n- ~(ã§)ãã even... (as an extreme example)\n- ~ãªãã/ããªãã¦ ...like (expresses surprise, disgust, or de-emphasis)\n- ~ã¾ã§ even... (to such an extent...)\n- ~ãããªã ...isn't it? (rhetorical, seeking agreement)\n- ~ã°ãã»ã© the more... the more...\n\n## 9. Methods, Scope, and Relation\n- ~ã«ãã£ã¦â¡ (Method) by... / by means of...\n- ~ã é ãã¦/ é ãã¦â  (Method) through... / via...\n- ~ã ä¸­å¿ ã« centered around... / focusing on...\n- ~ã¨ãã¦ as... / in the capacity of...\n- ~ã«ã¨ã£ã¦ for... / to... (from someone's perspective)\n- ~ã« å¯¾ ãã¦â  (Target) toward... / to... (target of an action or feeling)\n- ~ å ã for... / aimed at... / targeted at...\n- ~ã«ã¤ãã¦ about... / concerning...\n- ~ã¨ãã(ã«) according to... / as... / in the way that...\n- ~ã«ãã£ã¦â¢ (Variety) depending on...\n- ~ã« é¢ ãã¦/ é¢ ãã regarding... / concerning... (m\n\n[page truncated at 15000 of 41167 characters]\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_918531862481539041",
+    "name": "record_finding",
+    "args": {
+     "claim": "JLPT N5 covers roughly 800 vocabulary words and 100 kanji, while JLPT N4 covers about 1,500 vocabulary words and 300 kanji.",
+     "stance": "supports",
+     "source_title": "JLPT N5 Syllabus: Vocabulary, Grammar & Kanji Explained",
+     "source_url": "https://www.japaneselanguageclasses.com/blog/jlpt-n5-syllabus/",
+     "quote": "The JLPT N5 syllabus includes basic grammar, about 800 words, and 100 kanji, while JLPT N4 expands to 1500 words and 300 kanji."
+    },
+    "sig": "EqQBCqEBAVjVB3tW8BZf0g4uOLP3p8njnUm/J6cx9T8ExwTFjuVcpryogg4W/77WmZUeogwkrFb8fGc/C/1LRwPFTs4nW1cT9Izz659dceux0c7lmrmYFKP0kIoI0ad81Sk533Rg7Ht7Q4qkgwRv2rKAjXeuVK+ri0blHp4Y8d1n1OCqYBC+9+UUY1mU63JHCPtcwmAmYhZRq2WtfcvQvA5j9N3ZHSM="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_918531862481539041",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=3 quote_check=exact"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_1289264794644762270",
+    "name": "record_finding",
+    "args": {
+     "claim": "Frequency-ranked lists show approximately 798 words for N5 and 581 words for N4 (or around 1,300 to 1,500 total words across both levels).",
+     "stance": "supports",
+     "source_url": "https://practicejlpt.com/vocabulary/",
+     "quote": "Practice JLPT includes 11,493 graded Japanese words across N5 to N1 plus common extra vocabulary: N5 (798), N4 (581), N3 (1,702), N2 (1,778), N1 (3,309).",
+     "source_title": "JLPT Vocabulary Lists N5–N1: Words with… | Practice JLPT"
+    },
+    "sig": "EqQBCqEBAVjVB3voxfmqGuVRq8LfZ1B2FC9HCjyXIGAZ6HYHBBewigJz8mRqR7eEU4YazWuRcScXWBel2ecf3GfTIrfRYiGPWCV1qGFF4mNjZU46RIMcJHro/6C50prA1mtuyXFpLnC554zaH723ug9/W+WRd6a/fJWqXwEguRjoL792tgB7uSrBVEGbMS/v1fckvIqkjeiTKx5brMxA29QXU131X+A="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_1289264794644762270",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=1 quote_check=exact"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_935643866149230104",
+    "name": "record_finding",
+    "args": {
+     "source_title": "JLPT Grammar Lists N5 to N1: Japanese Grammar Dictionary",
+     "source_url": "https://my-senpai.com/grammar/jlpt/index.html",
+     "stance": "supports",
+     "claim": "JLPT N5 and N4 combined grammar scope typically encompasses around 120 to 150 core grammatical patterns (roughly 60-70 for N5 and 60-80 for N4).",
+     "quote": "These lists have 557 points: 63 at N5, 87 at N4, 117 at N3, 124 at N2, 166 at N1. Other publishers count more or fewer depending on how they split related patterns."
+    },
+    "sig": "EqQBCqEBAVjVB3sDyXM+PBEFjosBb3AK8FvF5Wo7h+DKRpm9MwElWMZ937LTNC17vzFVvQEXIKixPxsFuQoO7rraugTOugcMtCVDMkAWV3FPrtQcygPdOVPrxqXYNvg8DKEVATsxZru/9XD2apAxBNOs+fXEhgru+97QJzrfGMRPJ9nny8o3zTWY5L9mXxce4aaygnwRvPhA+XGSzxWAhyNltI3NBlM="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_935643866149230104",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=2 quote_check=exact"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_6061119472296753738",
+    "name": "subquestion_done",
+    "args": {
+     "confidence": "high",
+     "summary": "JLPT N5 and N4 combined encompass approximately 1,300 to 1,500 vocabulary words (about 800 for N5 and 500-600 for N4), 400 kanji (100 for N5 and 300 for N4), and roughly 130-150 grammar points (60-70 for N5 and 80 for N4)."
+    },
+    "sig": "EqQBCqEBAVjVB3uUHgJaGoXluYsumqRdE2xS+3uv9RLKzJJAUnkUVZ9EpmLC4mG7WUjxN2Q1M64OdS+8jIaDXfUbNcUA23jofcDiGz8G7jkwA5riJLwA1hpCCT8xEnA8NMt85gMKRei5O0d3LmiC3GQWaplhfeTXGf95Bo8vwmAd+wbK86XIN+rEl8D+sohMTNOtzXXyFRAzitDLQJcwbuIVIrn12zM="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_6061119472296753738",
+    "name": "subquestion_done",
+    "result": "status=done action=subquestion_done question=1"
+   }
+  ]
+ }
+]

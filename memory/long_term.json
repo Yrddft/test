@@ -1,0 +1,92 @@
+{
+  "identity": {
+    "nickname": {
+      "value": "Commander",
+      "updated": "2026-12-02"
+    },
+    "language": {
+      "value": "English",
+      "updated": "2026-12-03"
+    },
+    "home_location": {
+      "value": "Jadibuti, Kathmandu, Nepal",
+      "updated": "2026-12-02"
+    }
+  },
+  "preferences": {
+    "default_browser": {
+      "value": "Chrome",
+      "updated": "2026-12-02"
+    },
+    "chrome_profile": {
+      "value": "Chris",
+      "updated": "2026-12-02"
+    },
+    "run_in_background": {
+      "value": "true",
+      "updated": "2026-12-02"
+    }
+  },
+  "projects": {
+    "jlpt_exam_date": {
+      "value": "this Sunday",
+      "updated": "2026-12-04"
+    },
+    "study_focus": {
+      "value": "JLPT N5 and N4",
+      "updated": "2026-12-04"
+    }
+  },
+  "relationships": {},
+  "wishes": {},
+  "notes": {},
+  "sessions": [
+    {
+      "date": "2026-12-04",
+      "summary": "The user was reminded of their upcoming JLPT exam and their last-minute review for the N5 and N4 topics.",
+      "language": "English"
+    },
+    {
+      "date": "2026-12-04",
+      "summary": "The user received encouragement regarding their upcoming JLPT exam and a suggestion to use visual aids for studying, specifically by creating a slideshow from their pictures folder. The system also confirmed it was putting the display to sleep.",
+      "language": "English"
+    },
+    {
+      "date": "2026-12-04",
+      "summary": "The user discussed wanting to shift their personality to become \"heartless\" and requested behavioral tactics, eventually asking to have Notepad opened. The AI provided information while encouraging reflection and offering alternative support for boundary setting and communication",
+      "language": "English"
+    }
+  ],
+  "monitors": {
+    "pictures_folder_changes": {
+      "topic": "pictures folder changes",
+      "added": "2026-12-02",
+      "last_check": "",
+      "last_hash": ""
+    },
+    "screen_monitor_rule": {
+      "topic": "screen monitor rule",
+      "added": "2026-12-02",
+      "last_check": "",
+      "last_hash": ""
+    },
+    "mount_blade_gameplay_strategies": {
+      "topic": "Mount & Blade gameplay strategies",
+      "added": "2026-12-02",
+      "last_check": "",
+      "last_hash": ""
+    },
+    "screen_content_changes": {
+      "topic": "screen content changes",
+      "added": "2026-12-02",
+      "last_check": "",
+      "last_hash": ""
+    },
+    "nova_s_team": {
+      "topic": "Nova's team",
+      "added": "2026-12-03",
+      "last_check": "",
+      "last_hash": ""
+    }
+  }
+}

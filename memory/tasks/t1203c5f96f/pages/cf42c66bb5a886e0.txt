@@ -1,0 +1,14 @@
+## Verify Token
+Test whether a token works.
+API Token
+The preferred authorization scheme for interacting with the Cloudflare API. Create a token .
+Whether the API call was successful.
+Token identifier tag.
+Status of the token.
+The expiration time on or after which the JWT MUST NOT be accepted for processing.
+The time before which the token MUST NOT be accepted for processing.
+
+## Verify Token
+curl https://api.cloudflare.com/client/v4/user/tokens/verify \ -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN "
+{ "errors" : [ { "code" : 1000 , "message" : "message" , "documentation_url" : "documentation_url" , "source" : { "pointer" : "pointer" } } ], "messages" : [ { "code" : 1000 , "message" : "message" , "documentation_url" : "documentation_url" , "source" : { "pointer" : "pointer" } } ], "success" : true , "result" : { "id" : "ed17574386854bf78a67040be0a770b0" , "status" : "active" , "expires_on" : "2020-01-01T00:00:00Z" , "not_before" : "2018-07-01T05:20:00Z" } }
+{ "errors" : [ { "code" : 1000 , "message" : "message" , "documentation_url" : "documentation_url" , "source" : { "pointer" : "pointer" } } ], "messages" : [ { "code" : 1000 , "message" : "message" , "documentation_url" : "documentation_url" , "source" : { "pointer" : "pointer" } } ], "success" : true , "result" : { "id" : "ed17574386854bf78a67040be0a770b0" , "status" : "active" , "expires_on" : "2020-01-01T00:00:00Z" , "not_before" : "2018-07-01T05:20:00Z" } }

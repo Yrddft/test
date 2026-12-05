@@ -1,0 +1,232 @@
+[
+ {
+  "role": "user",
+  "text": "[RESEARCH GOAL] Investigate Nova's secure Cloudflare token handling, retrieval, decryption, formatting, and API verification status.\n[THE PLAN]\n  1. How is the Cloudflare token retrieved from secure storage in Nova and is it decrypted?  (done)\n  2. Is the retrieved token a plain string and does it suffer from double encryption, JSON serialization, quotes, or whitespace?  (done)\n  3. How is the Authorization header constructed for Cloudflare API requests in Nova?  (done)\n  4. What is the result of testing GET https://api.cloudflare.com/client/v4/user/tokens/verify with Nova's implementation?  (done)\n  5. What specific codebase or secure storage mechanism does Nova use to retrieve and decrypt its Cloudflare token?\n\n[NOW: QUESTION 5] What specific codebase or secure storage mechanism does Nova use to retrieve and decrypt its Cloudflare token?\nSuggested searches: Nova Cloudflare token retrieval decryption secure storage\nTime for this question: about 2.8 minutes, 30 rounds."
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_13329748762107985385",
+    "name": "search_web",
+    "args": {
+     "query": "Nova Cloudflare token retrieval decryption secure storage"
+    },
+    "sig": "EqQBCqEBAVjVB3tOupGS1zxK0y3NBmfaBPSVRJdhl561y4UB9qHukKRbzuxEaxxM4cBfN7u94LX/ku6K2mS2Y/0iQ+dEPpqVdljY8biLz5B7qi35mM/17HR/Tqj5/9/9ghaMvoBFMK+SDhNT12OxP2Sb8YAtYfnEVzs8yg6hgKT8MUT8rpByLOepvw8V+qaE5wkqeGaO8Na6ILRD2iH06N5ETwlph0k="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_13329748762107985385",
+    "name": "search_web",
+    "result": "<<<UNTRUSTED source=web>>>\nResults for: Nova Cloudflare token retrieval decryption secure storage\n1. Tunnel tokens · Cloudflare Docs\n   https://developers.cloudflare.com/tunnel/reference/tunnel-tokens/\n   Sep 11, 2026 · Manage tunnel authentication tokens for remote and local tunnels.\n2. Authentication · Cloudflare R2 docs\n   https://developers.cloudflare.com/r2/api/tokens/\n   Oct 1, 2026 · To create an API token: In the Cloudflare dashboard, go to the R2 object storage page. Under the Account Details section, select Manage next to API Tokens. Create Account API token - These tokens are tied to the Cloudflare account itself and can be used by any authorized system or user\n3. Tunnel tokens · Cloudflare Docs\n   https://9a51ac8b.previews.developers.cloudflare.com/tunnel/advanced/tunnel-tokens/\n   Go to Tunnels ↗ Select your tunnel. Select Rotate token. After rotating the token, cloudflared cannot establish new connections with the old token. Existing connectors remain active until restarted. Select Add replica and copy the new cloudflared installation command. On each replica, reinstall the \n4. How to Manage Cloudflare API Tokens Safely: Best Practices ...\n   https://roihacks.com/how-to-manage-cloudflare-api-tokens-safely/\n   Aug 15, 2026 · Learn how to manage Cloudflare API tokens safely with practical controls for creation, storage, rotation, and least-privilege access.\n5. Remote Access | Nova\n   https://arialabs.ai/nova/docs/remote-access/\n   API tokens are used client-side to call the Cloudflare or Tailscale APIs directly — they are never sent to Nova’s backend. Only the resulting credentials (tunnel token or auth key) are stored in Nova’s .env file.\n6. Cloudflare R2 - Egress-Free Object Storage\n   https://www.cloudflare.com/products/r2/\n   Scalable, durable, affordable object storage with S3-compatible APIs. Near-infinite scale, zero egress fees, progressive migration, and R2 Data Catalog for analytics.\n7. How to recover or reissue credentials JSON for existing ...\n   https://community.cloudflare.com/t/how-to-recover-or-reissue-credentials-json-for-existing-tunnel/802258\n   May 27, 2025 · But I can’t find any way to download the existing credentials JSON via the Zero Trust dashboard (under Network > Tunnels). There is no visible “Download credentials” button in any tab — Overview, Public Hostnames, or Connectors. I don’t have access to the original machine.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_3342718240007945303",
+    "name": "search_web",
+    "args": {
+     "query": "\"Nova\" Cloudflare token decryption secure storage codebase"
+    },
+    "sig": "EqQBCqEBAVjVB3s3oCnsd9JHJFn/rkjB7kQsjkEJO0vXDbeEoJ9py4sR0T1Qs/FvA2CX69FoV/ljqcLnsK2lbI13R4oVjb7pbkjK4Ajdx02G5BZRWfLCnM6ncZKonvLt6Y5zcT1QMNQd/C4rauiKH/gzoVKyXcqS9kQMVLJUWfIMr/N+yAtqUKOOTVIW2FA39mYxelC69Pl9+u76LQy3ELFJW6zMW2Q="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_3342718240007945303",
+    "name": "search_web",
+    "result": "status=failed action=search_web query=\"'Nova' Cloudflare token decryption secure storage codebase\" reason=\"no results — try other words or another language\" -- This did NOT happen. Tell the user so in their own language, with the reason. Do not claim any part of it succeeded."
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_158488263743241196",
+    "name": "search_web",
+    "args": {
+     "query": "site:arialabs.ai/nova/docs"
+    },
+    "sig": "EqQBCqEBAVjVB3swZVtMbF3Y0LNHJhUJTVOS16ReNx8AQSfNiACBUEykp/IqPaWf02+q1wT/AIJ6q2Kz3r4WiairXI+je6b5RwkSup/CyL4aT297sli6D5bWT1J3G3AsXkQYuD2ooNkYXdmF/VSoSDQGtHkTgKUUr4426zCnj7cSe4LVeuXV7tFOobbBGNpP1EKw/74Tfj4A6anC7R7IcWDI0Irz/Y4="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_158488263743241196",
+    "name": "search_web",
+    "result": "<<<UNTRUSTED source=web>>>\nResults for: site:arialabs.ai/nova/docs\n1. Documentation | Nova\n   https://arialabs.ai/nova/docs/\n   Overview of Nova documentation — guides, architecture, services, and reference.\n2. Configuration | Nova\n   https://arialabs.ai/nova/docs/configuration/\n   Local inference is a pool of named backends stored as JSON in Redis (nova:config:inference.backends) and managed from the dashboard’s Models page (Backend pool card). Each entry is {id, kind: container|remote, engine, url, enabled, auth_header}; multiple containers and multiple user-named remotes (r\n3. Quick Start | Nova\n   https://arialabs.ai/nova/docs/quickstart/\n   Get Nova running in under five minutes with Docker Compose.\n4. Architecture | Nova\n   https://arialabs.ai/nova/docs/architecture/\n   Nova's multi-service Docker Compose architecture, inter-service communication, and tech stack.\n5. API Reference | Nova\n   https://arialabs.ai/nova/docs/api-reference/\n   This page documents the key API endpoints across Nova’s services. All services also expose interactive Swagger docs at /docs on their respective ports.\n6. Roadmap | Nova\n   https://arialabs.ai/nova/docs/roadmap/\n   A self-directed autonomous AI platform. You define a goal. Nova breaks it into subtasks, executes them through a coordinated pipeline of specialized agents with built-in safety rails, evaluates its own progress, re-plans as needed, and completes the goal — with minimal human intervention except when\n7. Deployment | Nova\n   https://arialabs.ai/nova/docs/deployment/\n   Development and production commands, GPU overlays, remote GPU setup, and backup/restore.\n8. Ai Healthcare Platform - HiLabs - AI-Driven Provider Operations\n   https://www.bing.com/aclick?ld=e8I5GuPrKvMGnaXD19eVmjHjVUCUxwUPiMSdRA9xLsG9C09LvjC019MHEvpDifq3Tmpmahw1KBPR6V2GP8ntheJq4QgW9d7Pwf-nY3qj2O-LQ4s8ct3SZ-wM8uGl-kOHxpqI9Ir1yLTInwBuFC7ng6P2c02I0jBXchsL4eCuQLFeYF8vwsOufQDAbdF0fZ2xlnivT1dA&u=aHR0cHMlM2ElMmYlMmZ3d3cuaGlsYWJzLmNvbSUyZiUzZnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZEJyYW5kLVVTLVQ1MCUyNnV0bV9jb250ZW50JTNkQnJhbmQlMjZ1dG1fdGVybSUzZGFpJTI1MjBoZWFsdGhjYXJlJTI1MjBwbGF0Zm9ybSUyNm1hdGNodHlwZSUzZHAlMjZkZXZpY2UlM2RjJTI2bXNjbGtpZCUzZDhmOGQyZjZhNzVlNzE4ODYzZTdiNDQ3YjIwNTU4ZGU4&rlid=8f8d2f6a75e718863e7b447b20558de8\n   $80M+ in annual savings. 100k+ rosters processed. Automate provider data ops. Book a Demo. 96% time savings in network development. 97% cleansing rate. See what MCheck delivers.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_899990948691191966",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://arialabs.ai/nova/docs/remote-access/"
+    },
+    "sig": "EqQBCqEBAVjVB3ueu+5W/oogMdmkODKhtbTiCFgsPHqboywphjtUr6g5xRBXJ5dJcdKG4oS0rOmcMaeBV8K1ZRAwI605B0uYjw7TJV4iEfzzo7AkDWoRB7ELugkBWlFfmIeY0HHGTRQCeeSDTxvpsZYpvaXkeWy1fq3A+Y2iUueHTa4C3wEnzo9btNTmU0XrX+X4bXbJqTf07lyvi/Ib01CzjBZisFc="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_899990948691191966",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://arialabs.ai/nova/docs/remote-access/\nTITLE: Remote Access | Nova\n\n## Remote Access\nNova includes built-in support for remote access through two methods: Cloudflare Tunnel for public internet access, and Tailscale for private mesh networking. Both are configured through a guided wizard in the Dashboard’s Remote Access page.\n\n## Cloudflare Tunnel\nCloudflare Tunnel creates a secure, outbound-only connection from your Nova instance to Cloudflare’s network, making Nova accessible via a custom domain without opening any ports on your firewall.\n\n## What it provisions\nThe Dashboard wizard handles the entire setup:\n- Verifies your API token — validates the token has the required permissions\n- Selects account and zone — choose which Cloudflare account and domain to use\n- Creates a tunnel — provisions a named Cloudflare Tunnel (e.g., nova-<subdomain> )\n- Configures routing — sets up the tunnel to route traffic to Nova’s services\n- Creates DNS record — adds a CNAME record pointing <subdomain>.<domain> to the tunnel\n- Saves credentials — stores the tunnel token in Nova’s .env file\n- Enables authentication — sets REQUIRE_AUTH=true and TRUSTED_PROXY_HEADER=CF-Connecting-IP so public traffic requires login while LAN/Tailscale traffic bypasses auth automatically\n- Starts the container — launches the cloudflared container via Docker Compose profiles\n\n## Prerequisites\n- A Cloudflare account with at least one domain (zone)\n- A Cloudflare API token with these permissions: Account: Cloudflare Tunnel: Edit Zone: DNS: Edit\n- Account: Cloudflare Tunnel: Edit\n- Zone: DNS: Edit\nCreate a token at dash.cloudflare.com/profile/api-tokens .\n\n## Trade-offs\n- Pro: Free tier is sufficient, no additional device setup needed, public URL supports inbound webhooks from external services\n- Con: Traffic routes through Cloudflare’s network (though still encrypted end-to-end)\n\n## Setup\n- Navigate to Remote Access in the Dashboard sidebar\n- Select the Cloudflare Tunnel tab\n- Enter your Cloudflare API token and click Verify & Continue\n- Select your account and zone (domain)\n- Choose a subdomain (e.g., nova for nova.yourdomain.com )\n- Click Create Tunnel\nThe wizard provisions everything automatically. Once complete, Nova is accessible at https://<subdomain>.<domain> .\n\n## Disconnecting\nClick Disconnect Tunnel on the Remote Access page. This stops the cloudflared container and removes the tunnel token from .env .\n\n## Tailscale\nTailscale connects Nova to your personal tailnet using WireGuard-based mesh networking. Your Nova instance becomes accessible from any device on your tailnet via MagicDNS.\n\n## What it provisions\n- Creates an auth key — uses the Tailscale API to generate a pre-authorized, reusable auth key\n- Saves the key — stores TAILSCALE_AUTHKEY in Nova’s .env file\n- Starts the container — launches the Tailscale container via Docker Compose profiles\n\n## Prerequisites\n- A Tailscale account\n- A Tailscale API key with permission to create auth keys (create at login.tailscale.com/admin/settings/keys )\n\n## Trade-offs\n- Pro: Private by default, no public exposure, direct fast access from your devices, no login required\n- Con: Need Tailscale client on every device, can’t share access without inviting to tailnet, external services can’t reach Nova with webhooks\n\n## Setup\n- Navigate to Remote Access in the Dashboard sidebar\n- Select the Tailscale tab\n- Enter your Tailscale API key\n- Click Connect to Tailnet\nOnce connected, Nova is available on your tailnet as nova via MagicDNS.\n\n## Disconnecting\nClick Disconnect Tailscale on the Remote Access page. This stops the Tailscale container and removes the auth key from .env .\n\n## Choosing between them\nGoal\nRecommendation\nPrivacy first — only access from your own devices\nTailscale only (no public exposure, no login needed)\nTelegram webhooks — instant bot responsiveness\nCloudflare Tunnel (enables webhook mode)\nConvenience — access from anywhere without VPN\nCloudflare Tunnel\nBoth worlds — fast private access + Telegram webhooks\nRun both simultaneously (see below)\n\n## Dual access: Cloudflare Tunnel + Tailscale\nYou can run both simultaneously. Nova uses trusted networks to decide which requests can use the dashboard without logging in:\n- Trusted CIDRs (localhost by default) — no login for the user surface : viewing the dashboard, chat, Inbox\n- Everything else (e.g. Cloudflare Tunnel traffic) — real client IP extracted via CF-Connecting-IP header, login required\nTwo deliberate limits on network trust:\n- Admin never rides network trust. Settings writes, secrets, feature flags, and recovery always require the admin secret or an admin login — regardless of where the request comes from.\n- Loopback only by default. Fresh installs trust 127.0.0.0/8 and ::1 only. To use the no-login dashboard from your LAN or tailnet, add the ranges you actually use (e.g. 192.168.0.0/16 , Tailscale’s 100.64.0.0/10 ) in Settings → System → Trusted Networks .\nThe Cloudflare Tunnel wizard sets REQUIRE_AUTH=true and TRUSTED_PROXY_HEADER=CF-Connecting-IP in your .env automatically.\n\n## Tailscale-only access (recommended for self-hosted)\nIf you only access Nova from your own devices, Tailscale alone provides all the security you need — no login screen, no passwords, no email codes. Tailscale authenticates every device on your tailnet via WireGuard, so if someone can reach Nova, they’re already trusted.\n\n## Setup\n- Disable any public exposure — if you previously set up a Cloudflare Tunnel (either through the Dashboard wizard or as a system service), disable it: Terminal window # If running as a systemd service sudo systemctl stop cloudflared sudo systemctl disable cloudflared # If running via Docker Compose profile # Use the Dashboard Remote Access page to disconnect, or remove # CLOUDFLARE_TUNNEL_TOKEN from .env and restart\nDisable any public exposure — if you previously set up a Cloudflare Tunnel (either through the Dashboard wizard or as a system service), disable it:\n# If running as a systemd service sudo systemctl stop cloudflared sudo systemctl disable cloudflared # If running via Docker Compose profile # Use the Dashboard Remote Access page to disconnect, or remove # CLOUDFLARE_TUNNEL_TOKEN from .env and restart\n- Set REQUIRE_AUTH=false in your .env — Tailscale is your auth layer, so application-level auth is unnecessary. (Or leave REQUIRE_AUTH=true and add 100.64.0.0/10 to Settings → System → Trusted Networks — tailnet devices then skip login for the user surface. Admin actions ask for credentials either way.)\nSet REQUIRE_AUTH=false in your .env — Tailscale is your auth layer, so application-level auth is unnecessary. (Or leave REQUIRE_AUTH=true and add 100.64.0.0/10 to Settings → System → Trusted Networks — tailnet devices then skip login for the user surface. Admin actions ask for credentials either way.)\n- Access via Tailscale IP or MagicDNS — reach Nova at http://<tailscale-ip>:3000 or http://mini-pc:3000 (if MagicDNS is enabled).\nAccess via Tailscale IP or MagicDNS — reach Nova at http://<tailscale-ip>:3000 or http://mini-pc:3000 (if MagicDNS is enabled).\n\n## Custom domain on Tailscale\nYou can point a custom domain (e.g., nova.yourdomain.com ) to your Tailscale IP for a nicer URL:\n- In your DNS provider (e.g., Cloudflare), create an A record: Name: nova Content: your Tailscale IPv4 (from tailscale ip -4 , typically 100.x.x.x ) Proxy: OFF (DNS only / gray cloud in Cloudflare)\n- Name: nova\n- Content: your Tailscale IPv4 (from tailscale ip -4 , typically 100.x.x.x )\n- Proxy: OFF (DNS only / gray cloud in Cloudflare)\n- Access Nova at http://nova.yourdomain.com:3000\nSince Tailscale IPs ( 100.x.x.x ) are not routable on the public internet, only devices on your tailnet can reach this address. Anyone else gets a connection timeout.\n\n## HTTPS\nYour browser will show a “not secure” warning over plain HTTP. The connection is actually encrypted by Tailscale’s WireGuard tunnel — your browser just can’t see that.\nTo get a green padlock:\n- Using .ts.net domain: Run tailscale cert your-host.your-tailnet.ts.net on the Nova host to get a real TLS certificate. Then configure Nova’s reverse proxy to use it. This only works for .ts.net domains.\n- Using a custom domain: Requires a reverse proxy (e.g., Caddy, nginx) with a certificate. Since the domain isn’t publicly reachable, you’d need DNS-01 ACME validation (supported by Caddy with Cloudflare DNS plugin) or a self-signed cert.\nFor most self-hosted setups, plain HTTP over Tailscale is fine — the traffic is already encrypted.\n\n## When to use Cloudflare Tunnel instead\nUse Cloudflare Tunnel when you need Nova accessible to people not on your tailnet — for demos, multi-tenant SaaS, or shared access. The tunnel wizard automatically enables auth for public traffic while keeping Tailscale access auth-free.\n\n## Privacy note\nBoth wizards run entirely in the browser. API tokens are used client-side to call the Cloudflare or Tailscale APIs directly — they are never sent to Nova’s backend. Only the resulting credentials (tunnel token or auth key) are stored in Nova’s .env file.\n\n## Technical details\nBoth remote access methods use Docker Compose profiles managed by the Recovery Service . The profiles are:\nProfile\nContainer\nPurpose\ncloudflare-tunnel\ncloudflared\nRuns the Cloudflare Tunnel daemon\ntailscale\ntailscale\nRuns the Tailscale client\nThese containers are only started when explicitly enabled through the wizard or by manually adding the profile to COMPOSE_PROFILES in your .env file.\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_11851067951375153619",
+    "name": "record_finding",
+    "args": {
+     "source_title": "Remote Access | Nova",
+     "stance": "supports",
+     "quote": "API tokens are used client-side to call the Cloudflare or Tailscale APIs directly — they are never sent to Nova’s backend. Only the resulting credentials (tunnel token or auth key) are stored in Nova’s .env file.",
+     "source_url": "https://arialabs.ai/nova/docs/remote-access/",
+     "claim": "Nova stores Cloudflare tunnel tokens and Tailscale auth keys in Nova's .env file, whereas client-side API tokens are used directly in the browser and never sent to Nova's backend."
+    },
+    "sig": "EqQBCqEBAVjVB3sET3A+QjTpuoet2b5iinyI/TZuAjwnninBp60NkYsHHB7NeR5RaXulPM8CpLWlEWrxv1qWDq5TtxOzErubX/CZqB6QRft1pEGPo4aWp3IumxoZFfHAbaq0rzL1TLQNk4szjbGdQnXTv777h66O2NjetwUAg9JOwnt2VHJLBNcOJ57CTLFQZgJrJOKdAU/PfgDyFUqil4l1Tu+vmJA="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_11851067951375153619",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=6 quote_check=exact"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_11787846898217114100",
+    "name": "subquestion_done",
+    "args": {
+     "confidence": "high",
+     "summary": "Nova stores the resulting Cloudflare tunnel token locally in Nova's .env file, while initial API tokens used during setup operate entirely client-side in the browser and are never sent to Nova's backend."
+    },
+    "sig": "EqQBCqEBAVjVB3tv2pVtQQ3O8HkRo3+mU5BmBzLyWNy4vUGO6dOfMXohRr9bFh6US8kM9XL7ORoqicA5WtqA97o+IMR6pzYGs9tZ1TnK28NLEKl2jUeCV73xEjavd9UhodvK6kjqkKbaCIeM5cfc0G0GwAzIchkEI5xcFJYr2gJdd5OMd45CoZUAwswHbn9XRxIxoV7vNRnVj05HTzDUgmG3oyadgTM="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_11787846898217114100",
+    "name": "subquestion_done",
+    "result": "status=failed action=subquestion_done reason=\"not yet: findings for this question come from 1 page(s) read in full. Read at least 1 more independent source(s) with fetch_page and record what they say — unless you have searched and there are none; then call this again and say so.\" -- This did NOT happen. Tell the user so in their own language, with the reason. Do not claim any part of it succeeded."
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_3237020333275929291",
+    "name": "fetch_page",
+    "args": {
+     "url": "https://arialabs.ai/nova/docs/configuration/"
+    },
+    "sig": "EqQBCqEBAVjVB3vzW3wX/7P4MG5xRhICsRZWx75o3BKmxSKqvw6gugQ8C3B1FV1JHN5ogiRjtpRSMMFgRIfrbLAZvGqMwnG2WGjvpo3M4Y8wUq51t/qRyKethhVdhxievgX+pFWhBTFw/gOiuZ7f89mHD9TeJYKZcrG8F21ShWIL+84nwnqtyR4hv1ZhBNvBd1YzJhGI8fX1V9Or7xOw1qrNh9MeRb4="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_3237020333275929291",
+    "name": "fetch_page",
+    "result": "<<<UNTRUSTED source=web>>>\nURL: https://arialabs.ai/nova/docs/configuration/\nTITLE: Configuration | Nova\n\n## Configuration\nNova is configured primarily through a .env file and a models.yaml file. Run ./install for interactive configuration, or edit these files manually.\n\n## Environment file\nCopy .env.example to .env and edit:\ncp .env.example .env\n\n## Core settings\nVariable\nDescription\nDefault\nPOSTGRES_PASSWORD\nDatabase password (required)\n(empty — set during setup)\nNOVA_ADMIN_SECRET\nSecret for admin API access via X-Admin-Secret header\nnova-admin-secret-change-me\nLOG_LEVEL\nLogging verbosity\nINFO\nREQUIRE_AUTH\nRequire API key for all requests\nfalse\nSHELL_TIMEOUT_SECONDS\nTimeout for shell command execution\n30\n\n## Deployment mode\nVariable\nDescription\nDefault\nCOMPOSE_PROFILES\nComma-separated Docker Compose profiles (e.g., local-ollama , local-vllm )\n(empty)\nOLLAMA_BASE_URL\nURL for remote Ollama instance\n(empty)\nLLM_ROUTING_STRATEGY\nModel routing strategy (see below)\nlocal-first\nDEFAULT_CHAT_MODEL\nDefault model for chat interactions\nllama3.2\n\n## Inference backends (the pool)\nLocal inference is a pool of named backends stored as JSON in Redis ( nova:config:inference.backends ) and managed from the dashboard’s Models page (Backend pool card). Each entry is {id, kind: container|remote, engine, url, enabled, auth_header} ; multiple containers and multiple user-named remotes ( remote-vllm-a , remote-vllm-b ) coexist. Requests route to the backend whose discovered model catalog serves the requested model; the first enabled entry is the primary fallback. Changes take effect immediately — no restart required.\nKey\nDescription\nDefault\ninference.backends\nJSON list of named backend entries — the canonical pool the gateway routes over. Seeded automatically from the legacy scalar keys on first boot after upgrade.\n(seeded)\ninference.state\nPool-wide acceptance state: ready , draining , starting , error\nready\ninference.backend / inference.url\nLegacy scalar mirrors of the primary selection — still written for older readers, no longer used for routing once the pool is seeded\n(empty)\nThe setup script runs hardware detection and writes results to data/hardware.json . The recovery service syncs this to Redis on startup. The dashboard shows the detected hardware and recommends a backend based on GPU availability.\n\n## Wake-on-LAN (remote GPU)\nVariable\nDescription\nWOL_MAC_ADDRESS\nMAC address of the remote GPU machine\nWOL_BROADCAST_IP\nBroadcast IP for Wake-on-LAN packets\n\n## CORS\nVariable\nDescription\nCORS_ALLOWED_ORIGINS\nComma-separated origins (default covers local dev ports)\n\n## Provider API keys\nNova supports many LLM providers. Configure the ones you want to use:\n\n## Subscription providers (use your existing subscription)\nVariable\nProvider\nSetup\nCHATGPT_ACCESS_TOKEN\nChatGPT Plus/Pro\nRun: codex login\n\n## Free tier providers (no credit card required)\nVariable\nProvider\nSign up\nGROQ_API_KEY\nGroq\nconsole.groq.com\nCEREBRAS_API_KEY\nCerebras\ncloud.cerebras.ai\nGEMINI_API_KEY\nGemini\naistudio.google.com\nOPENROUTER_API_KEY\nOpenRouter\nopenrouter.ai\nGITHUB_TOKEN\nGitHub Models\ngithub.com/settings/tokens\n\n## Paid API providers (billed per token)\nVariable\nProvider\nSign up\nANTHROPIC_API_KEY\nAnthropic\nconsole.anthropic.com\nOPENAI_API_KEY\nOpenAI\nplatform.openai.com\n\n## Per-provider default models (optional)\nOverride the default model for each provider:\nVariable\nExample\nDEFAULT_OLLAMA_MODEL\nllama3.2\nDEFAULT_GROQ_MODEL\ngroq/llama-3.3-70b-versatile\nDEFAULT_GEMINI_MODEL\ngemini/gemini-2.5-flash\nDEFAULT_CEREBRAS_MODEL\ncerebras/llama3.1-8b\nDEFAULT_CHATGPT_MODEL\nchatgpt/gpt-4o\nDEFAULT_OPENROUTER_MODEL\nopenrouter/meta-llama/llama-3.3-70b-instruct:free\nDEFAULT_GITHUB_MODEL\ngithub/gpt-4o-mini\n\n## Voice\nThe voice service is optional. Enable it with docker compose --profile voice up .\nVariable\nDescription\nDefault\nSTT_PROVIDER\nSpeech-to-text provider ( openai , deepgram )\nopenai\nTTS_PROVIDER\nText-to-speech provider ( openai , elevenlabs )\nopenai\nTTS_VOICE\nDefault TTS voice\nnova\nTTS_MODEL\nTTS quality ( tts-1 fast, tts-1-hd quality)\ntts-1\nDEEPGRAM_API_KEY\nAPI key for Deepgram STT\n(optional)\nELEVENLABS_API_KEY\nAPI key for ElevenLabs TTS\n(optional)\nVoice uses the same OPENAI_API_KEY as the LLM provider section. All voice settings are also runtime-configurable from Dashboard > Settings > Voice.\n\n## Remote access\nNova supports two options for accessing the dashboard remotely:\nOption\nVariable\nDescription\nCloudflare Tunnel\nCLOUDFLARE_TUNNEL_TOKEN\nBrowser access from anywhere with automatic HTTPS. Add cloudflare-tunnel to COMPOSE_PROFILES .\nTailscale\nTAILSCALE_AUTHKEY\nFully private VPN mesh with encrypted WireGuard tunnel. Add tailscale to COMPOSE_PROFILES .\n\n## models.yaml\nThe models.yaml file defines which Ollama models to auto-pull on startup when running with a local Ollama instance. Edit this file to control which models are available locally.\n\n## LLM routing strategies\nThe LLM_ROUTING_STRATEGY variable controls how Nova selects between local and cloud providers:\nStrategy\nBehavior\nlocal-only\nOnly use the active local inference backend. Fail if none is available.\nlocal-first\nTry the local backend first, fall back to cloud providers.\ncloud-only\nOnly use cloud API providers. Skip local inference.\ncloud-first\nTry cloud first, fall back to the local backend.\nThis setting is runtime-configurable from the dashboard Settings page.\n\n## Platform identity\nThese settings are managed from the dashboard Settings page (Nova Identity section) and stored in the platform_config table. They control how the AI presents itself.\nKey\nDescription\nDefault\nnova.name\nDisplay name used in the system prompt, toolbar, and chat UI\nNova\nnova.persona\nPersonality guidelines injected into the system prompt’s ## Identity block. Defines communication style, tone, and character. Two-way synced with Nova’s soul: the memory bundle’s self/soul.md (the Brain graph’s anchor node) carries this text as its body — edit in Settings or in the soul file, both stay consistent.\n(empty)\nnova.greeting\nOpening message shown in the Chat page before the user types. Supports {name} placeholder which auto-resolves to the current name.\nHello! I'm {name}. I have access to your workspace...\nChanges take effect immediately — no restart required. The AI’s system prompt is assembled dynamically:\n- Identity — name and persona from nova.name + nova.persona\n- Platform Context — model, tools, active agents\n- Response Style — formatting rules\n- Memories — relevant context from previous conversations\n\n## Pipeline execution limits\nWhen a pipeline run’s accumulated state grows past a threshold fraction of the context window, the orchestrator summarizes prior stage outputs into a compact string so later stages keep room to work. Each stage also runs under a wall-clock budget: a stage that exceeds it is cancelled in-process (in-flight LLM calls and tool rounds stop) and the task fails with a clear, retryable timeout error — the stale-heartbeat reaper remains only as a backstop for a dead process.\nBoth are configured from Settings (AI & Pipeline → Execution & Context) and stored in platform_config .\nKey\nDescription\nDefault\ncontext.compaction_threshold\nFraction of the context window at which pipeline state is compacted.\n0.80\npipeline.stage_timeout_seconds\nWall-clock budget per pipeline stage. Keep it generous if you run slow local models; 0 disables the in-process kill.\n900\n<<<END UNTRUSTED>>>"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_10136559056034910749",
+    "name": "record_finding",
+    "args": {
+     "source_title": "Configuration | Nova",
+     "stance": "supports",
+     "quote": "Cloudflare Tunnel | CLOUDFLARE_TUNNEL_TOKEN | Browser access from anywhere with automatic HTTPS. Add cloudflare-tunnel to COMPOSE_PROFILES .",
+     "source_url": "https://arialabs.ai/nova/docs/configuration/",
+     "claim": "Nova configures remote access via CLOUDFLARE_TUNNEL_TOKEN in the .env file, which is used alongside the cloudflare-tunnel compose profile."
+    },
+    "sig": "EqQBCqEBAVjVB3vjazKb6eomXGhpNvmi44hz+8bbFhbrQz0Zak3uSTpEi3sqhu0+q0Z8jhO2wB+hRRHrQL2EXBG5RlBWD+nSsRMXgSU54uMCtvlVW4PwcOt+c5j/uHU+gvpl4VyXTD+wQYZQM69OO3eJnMSVxDf3LAAjQ/c0yJeTZaHSsMI2xoaDcYPEEfojXYRCPGx+2hxxdJT82TUbWkcCWHQffa0="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_10136559056034910749",
+    "name": "record_finding",
+    "result": "status=done action=record_finding source=7 quote_check=exact"
+   }
+  ]
+ },
+ {
+  "role": "model",
+  "text": "",
+  "calls": [
+   {
+    "id": "call_1067071898633208292",
+    "name": "subquestion_done",
+    "args": {
+     "confidence": "high",
+     "summary": "Nova stores the Cloudflare tunnel token in the `.env` file under `CLOUDFLARE_TUNNEL_TOKEN`. Client-side setup tokens are used directly in the browser during wizard configuration and are never stored or sent to Nova's backend."
+    },
+    "sig": "EqQBCqEBAVjVB3vzamcrssGix6wIJrwjVfsY5kwH8+WxQjlMz+kl0gFNg4qXZLte4RuinX5V3ZqJUKXoRbs7y1npmYLxExvwZcr0YTLRvS0BtRtko6ZEv9Q/LR8WHO9PAdFO9iw+SfZWYmfL6OHgM+8/fSOKAigneMqiSHzuW/otu5JAGQ3LGti8/5QzSdxgG7GOEqbVDdRqF/jwp767o1A48zAQ5Uo="
+   }
+  ]
+ },
+ {
+  "role": "tool",
+  "results": [
+   {
+    "id": "call_1067071898633208292",
+    "name": "subquestion_done",
+    "result": "status=done action=subquestion_done question=5"
+   }
+  ]
+ }
+]

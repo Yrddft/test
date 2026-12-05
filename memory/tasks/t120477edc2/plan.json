@@ -1,0 +1,21 @@
+{
+ "goal": "Create a detailed 2-day hour-by-hour study plan for complete revision of JLPT N5 and N4 grammar, vocabulary, and kanji.",
+ "language": "English",
+ "complete": "An hour-by-hour schedule covering today and tomorrow that efficiently alternates between N5 and N4 grammar, vocabulary, and kanji for optimal retention, saved as jlpt_2day_plan.txt in the Documents folder.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "What is the scope of JLPT N5 and N4 grammar, vocabulary, and kanji to gauge the volume for a 2-day cram/revision plan?",
+   "queries": [
+    "JLPT N5 N4 vocabulary grammar kanji list count",
+    "JLPT N5 N4 summary syllabus"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}
