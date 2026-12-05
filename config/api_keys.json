@@ -1,0 +1,57 @@
+{
+    "os_system": "windows",
+    "local_only": false,
+    "gemini_api_key": "AQ.Ab8RN6LBAtlSpicd2IEvfu2z-m3OSGJ4uNT-LmXHvoRbLGnipg",
+    "providers": {
+        "creds": {
+            "whisper@local": {
+                "backend": "local",
+                "base_url": "",
+                "api_key": "",
+                "catalog": "local",
+                "model": "base",
+                "device": "cpu",
+                "language": "",
+                "download_root": ""
+            },
+            "whisper@groq": {
+                "backend": "api",
+                "model": "whisper-large-v3-turbo",
+                "base_url": "https://api.groq.com/openai/v1",
+                "catalog": "groq",
+                "vision": "",
+                "api_key": "",
+                "device": "cpu",
+                "language": "",
+                "download_root": ""
+            },
+            "openai_compat@ollama": {
+                "base_url": "http://127.0.0.1:11434/v1",
+                "model": "",
+                "max_tools": "14",
+                "max_tool_chars": "12000",
+                "catalog": "ollama",
+                "api_key": "",
+                "vision": ""
+            },
+            "openai_compat@custom": {
+                "catalog": "custom"
+            }
+        }
+    },
+    "assistant_name": "JARVIS",
+    "user_name": "chris",
+    "ui_color": "#4c00ff",
+    "push_to_talk_enabled": true,
+    "wake_word_enabled": false,
+    "hud_style": "core",
+    "morning_brief_enabled": false,
+    "voice_name": "Charon",
+    "plugins_enabled": {
+        "earth_globe": true,
+        "youtube_controller": true,
+        "magi_system": false,
+        "agent_command_center": false
+    },
+    "camera_index": 0
+}
